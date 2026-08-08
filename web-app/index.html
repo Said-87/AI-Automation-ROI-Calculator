@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>AI Automation ROI Calculator</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main class="page">
+    <section class="hero">
+      <p class="eyebrow">SafeX Solutions Internship · Week 4</p>
+      <h1>AI Automation ROI Calculator</h1>
+      <p>Estimate time saved, monthly cost savings, payback period, and first-year ROI for a chatbot or email drafting assistant.</p>
+    </section>
+
+    <section class="calculator">
+      <div class="panel">
+        <h2>Inputs</h2>
+        <label>Monthly customer queries / tickets
+          <input id="queries" type="number" min="0" value="1800" />
+        </label>
+        <label>Average manual handling time per query (minutes)
+          <input id="minutes" type="number" min="0" value="8" />
+        </label>
+        <label>Staff hourly cost (PKR)
+          <input id="hourly" type="number" min="0" value="700" />
+        </label>
+        <label>Automation success rate (%)
+          <input id="rate" type="number" min="0" max="100" value="55" />
+        </label>
+        <label>Monthly AI operating cost (PKR)
+          <input id="aiCost" type="number" min="0" value="12000" />
+        </label>
+        <label>One-time setup cost (PKR)
+          <input id="setup" type="number" min="0" value="75000" />
+        </label>
+        <div class="buttons">
+          <button id="telecomExample">Telecom Support Example</button>
+          <button id="emailExample">Email Drafting Example</button>
+        </div>
+      </div>
+
+      <div class="panel results">
+        <h2>Estimated Output</h2>
+        <div class="grid">
+          <article><span id="manualHours">0</span><small>Manual hours/month</small></article>
+          <article><span id="manualCost">PKR 0</span><small>Manual cost/month</small></article>
+          <article><span id="hoursSaved">0</span><small>Hours saved/month</small></article>
+          <article><span id="netSavings">PKR 0</span><small>Net savings/month</small></article>
+          <article><span id="annualSavings">PKR 0</span><small>Annual net savings</small></article>
+          <article><span id="payback">0</span><small>Payback months</small></article>
+          <article><span id="roi">0%</span><small>First-year ROI</small></article>
+          <article><span id="fte">0</span><small>FTE capacity saved</small></article>
+        </div>
+        <p class="note">This is an estimate for discovery conversations. Use measured pilot data before making business promises.</p>
+      </div>
+    </section>
+
+    <section class="explainer">
+      <h2>Client-ready explanation</h2>
+      <p>The calculator is designed for telecom-style customer support and routine email drafting. It assumes AI handles or drafts repetitive work while humans continue to review uncertain, complex, or sensitive cases.</p>
+      <p><strong>Core formula:</strong> Net savings = monthly queries × minutes per query ÷ 60 × automation rate × hourly cost − monthly AI operating cost.</p>
+    </section>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>

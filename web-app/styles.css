@@ -1,0 +1,37 @@
+:root {
+  --navy: #0f172a;
+  --blue: #1d4ed8;
+  --soft-blue: #dbeafe;
+  --soft-green: #dcfce7;
+  --soft-amber: #fef3c7;
+  --text: #334155;
+  --line: #cbd5e1;
+  --bg: #f8fafc;
+  --white: #ffffff;
+}
+* { box-sizing: border-box; }
+body { margin: 0; font-family: Arial, sans-serif; background: var(--bg); color: var(--text); }
+.page { width: min(1120px, 92vw); margin: 0 auto; padding: 36px 0; }
+.hero { background: var(--white); border: 1px solid var(--line); border-radius: 20px; padding: 32px; margin-bottom: 22px; }
+.eyebrow { color: var(--blue); font-weight: 700; letter-spacing: 0.04em; text-transform: uppercase; font-size: 0.8rem; }
+h1 { color: var(--navy); font-size: clamp(2rem, 4vw, 3.5rem); line-height: 1; margin: 10px 0; }
+h2 { color: var(--navy); margin-top: 0; }
+.calculator { display: grid; grid-template-columns: 0.85fr 1.15fr; gap: 22px; align-items: start; }
+.panel, .explainer { background: var(--white); border: 1px solid var(--line); border-radius: 20px; padding: 24px; }
+label { display: grid; gap: 6px; margin-bottom: 14px; font-weight: 700; color: var(--navy); }
+input { width: 100%; border: 1px solid var(--line); border-radius: 10px; padding: 12px; font-size: 1rem; }
+.buttons { display: flex; gap: 10px; flex-wrap: wrap; }
+button { border: 0; background: var(--blue); color: white; padding: 11px 14px; border-radius: 10px; font-weight: 700; cursor: pointer; }
+button:nth-child(2) { background: #15803d; }
+.grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; }
+article { background: var(--soft-blue); border: 1px solid #bfdbfe; border-radius: 14px; padding: 16px; }
+article:nth-child(3n) { background: var(--soft-green); border-color: #bbf7d0; }
+article:nth-child(4n) { background: var(--soft-amber); border-color: #fde68a; }
+span { display: block; font-size: clamp(1.4rem, 3vw, 2rem); color: var(--navy); font-weight: 800; margin-bottom: 4px; }
+small { font-weight: 700; }
+.note { margin-top: 18px; padding: 12px; background: var(--bg); border-radius: 12px; }
+.explainer { margin-top: 22px; }
+@media (max-width: 820px) {
+  .calculator { grid-template-columns: 1fr; }
+  .grid { grid-template-columns: 1fr; }
+}
